@@ -1,60 +1,85 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TECHNOW | Past & Now</title>
+
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;font-family:Arial,sans-serif;
- background:#07152d;color:white;
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#07152d;
+ color:white;
 }
 header{
- background:#10294d;padding:22px;
- text-align:center;position:sticky;top:0;
- z-index:5;
+ background:#10294d;
+ padding:22px 10px;
+ text-align:center;
+ position:sticky;
+ top:0;
+ z-index:10;
 }
-header h2{margin:0 0 15px;color:#68d7ff}
-nav button,.btn{
- padding:13px 22px;border:1px solid #65caff;
- border-radius:30px;background:transparent;
- color:white;font-size:16px;margin:4px;
+header h2{color:#68d7ff}
+nav button{
+ padding:12px 22px;
+ margin:5px;
+ border:1px solid #68caff;
+ border-radius:30px;
+ background:transparent;
+ color:white;
+ font-size:16px;
  cursor:pointer;
 }
-nav button:hover,.btn:hover{background:#2870bb}
-main{max-width:900px;margin:auto;padding:25px}
+nav button:hover,nav button.active{
+ background:#2874c8;
+}
+main{max-width:950px;margin:auto;padding:20px}
 .hero{
- padding:55px 10px;text-align:center;
- background:linear-gradient(130deg,#10294d,#17639a);
+ padding:45px 15px;
+ text-align:center;
+ background:linear-gradient(130deg,#10294d,#1765a5);
  border-radius:20px;
+ margin-bottom:25px;
 }
-.hero h1{font-size:42px}
-.hero p{font-size:19px;line-height:1.7}
-.card{
- background:#142b4b;padding:22px;
- border-radius:20px;margin:25px 0;
-}
-.card img{
- width:100%;height:220px;object-fit:cover;
- border-radius:14px;
-}
-.card h2{color:#6bd8ff}
-.card p{line-height:1.8;color:#d7e5f5}
+.hero h1{font-size:42px;margin:15px}
+.hero p{font-size:19px;line-height:1.7;color:#d9eaff}
 .page{display:none}
 .page.active{display:block}
-footer{text-align:center;padding:30px;color:#9bb6d2}
+.card{
+ background:#122747;
+ border:1px solid #31577f;
+ border-radius:20px;
+ padding:18px;
+ margin:22px 0;
+}
+.card img{
+ width:100%;
+ height:230px;
+ object-fit:cover;
+ border-radius:13px;
+}
+.card h2{color:#68d7ff}
+.card p{font-size:17px;line-height:1.6;color:#d6e3f5}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#9bb5d4;
+}
 </style>
 </head>
+
 <body>
 
 <header>
 <h2>TECHNOW | PAST & NOW</h2>
 <nav>
-<button onclick="showPage('home')">Home</button>
-<button onclick="showPage('past')">Past</button>
-<button onclick="showPage('now')">Now</button>
+<button class="active" onclick="showPage('home',this)">Home</button>
+<button onclick="showPage('past',this)">Past</button>
+<button onclick="showPage('now',this)">Now</button>
 </nav>
 </header>
 
@@ -62,64 +87,80 @@ footer{text-align:center;padding:30px;color:#9bb6d2}
 
 <section id="home" class="page active">
 <div class="hero">
+<p> A JOURNEY THROUGH TIME </p>
 <h1>Technology Past & Now</h1>
-<p>Explore how communication and video games changed from the past to today.</p>
-<button class="btn" onclick="showPage('past')">Explore the Past →</button>
-<button class="btn" onclick="showPage('now')">Explore Now →</button>
+<p>
+Explore how communication and video games
+changed from the past to today.
+Discover inventions, features and examples.
+</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Modern technology">
+<h2>Welcome to TECHNOW</h2>
+<p>Travel through time and discover how technology changed our lives.</p>
 </div>
 </section>
 
 <section id="past" class="page">
 <div class="hero">
 <h1>⌛ The Past</h1>
-<p>Discover the technology people used in earlier times.</p>
+<p>Discover old communication devices and classic video games.</p>
 </div>
 
 <div class="card">
 <h2>☎️ Communication in the Past</h2>
-<img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=900" alt="Old telephone">
-<p>In the past, people used letters and landline telephones to communicate. Letters took days or weeks to arrive. Telephone calls were usually made from home.</p>
+<img src="https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=900" alt="Vintage telephone">
+<p>People used landline telephones and handwritten letters to communicate. Messages took longer to reach other people.</p>
 </div>
 
 <div class="card">
 <h2>🎮 Video Games in the Past</h2>
 <img src="https://images.unsplash.com/photo-1592840496694-26d035b52b48?w=900" alt="Retro video games">
-<p>Early video games had simple graphics and limited colors. People played games on arcade machines and old home consoles.</p>
+<p>Early video games had simple graphics, basic sounds and limited gameplay. Classic consoles were popular in homes.</p>
 </div>
 </section>
 
 <section id="now" class="page">
 <div class="hero">
-<h1>🚀 Now</h1>
+<h1>🚀 Technology Today</h1>
 <p>Discover modern technology and how it changed our lives.</p>
 </div>
 
 <div class="card">
 <h2>📱 Communication Today</h2>
-<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Modern communication">
-<p>Today, people use smartphones, social media, instant messaging and video calls. Messages can reach people around the world in seconds.</p>
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900" alt="Modern smartphone">
+<p>Today, people use smartphones, social media and video calls to communicate instantly across the world.</p>
 </div>
 
 <div class="card">
 <h2>🕹️ Video Games Today</h2>
 <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=900" alt="Modern gaming setup">
-<p>Modern video games have realistic graphics, online multiplayer, virtual reality and advanced gaming consoles. Players can play with friends around the world.</p>
+<p>Modern video games have realistic graphics, online multiplayer, advanced sound and virtual reality.</p>
 </div>
 </section>
 
 </main>
 
 <footer>
-TECHNOW | A Journey Through Time
+<p>TECHNOW | Past & Now</p>
+<p>Discover how technology changes our world.</p>
 </footer>
 
 <script>
-function showPage(page){
- document.querySelectorAll('.page').forEach(p=>{
-  p.classList.remove('active');
+function showPage(id,button){
+ document.querySelectorAll('.page').forEach(page=>{
+  page.classList.remove('active');
  });
- document.getElementById(page).classList.add('active');
- window.scrollTo(0,0);
+ document.getElementById(id).classList.add('active');
+
+ document.querySelectorAll('nav button').forEach(btn=>{
+  btn.classList.remove('active');
+ });
+ button.classList.add('active');
+
+ window.scrollTo({top:0,behavior:'smooth'});
 }
 </script>
 
